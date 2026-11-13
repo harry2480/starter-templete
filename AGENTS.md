@@ -84,6 +84,7 @@ Loopを有効にしたプロジェクトでは、Issue作成に `/loop-issue`、
 3. `{{CHECK_CMD_3 / 例：pnpm run test:unit}}` - ユニットテスト
 
 いずれかが失敗した場合は修正してからpushすること。
+また、レビューの際は、必ずClaudeレビュー➔Codexレビュー（APIではなくCLI）➔修正➔PRの順で進める。CIに失敗したら追加pushで対応してください。
 
 ## 開発コマンド
 
