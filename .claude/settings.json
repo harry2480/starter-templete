@@ -1,4 +1,7 @@
 {
+  "attribution": {
+    "sessionUrl": false
+  },
   "language": "japanese",
   "hooks": {
     "PostToolUse": [
