@@ -38,7 +38,7 @@ Loopを使う場合は [docs/loop-engineering.md](docs/loop-engineering.md) の�
 
 ### アーキテクチャ
 
-pnpm workspace monorepo。`apps/webapp/` に Next.js 15 App Router アプリ。
+pnpm workspace monorepo。`apps/webapp/` に Next.js 16 App Router アプリ。
 
 バックエンド (`src/backend/`) は DDD 4層構造:
 
