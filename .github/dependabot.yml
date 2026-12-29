@@ -1,5 +1,7 @@
 # Dependabot 設定（テンプレート）
 # 依存関係の自動更新 PR を作成する。
+# テンプレート自体は更新しないため、PR の上限を 0 にして定期更新を止めている。
+# 派生プロジェクトで使う場合は、下の open-pull-requests-limit を 2 か所とも変更する。
 # 詳細: https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 version: 2
 updates:
@@ -11,7 +13,7 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "Asia/Tokyo"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0 # 有効にするときは 10 に変更
     commit-message:
       prefix: "chore(deps)"
       prefix-development: "chore(deps-dev)"
@@ -30,6 +32,6 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "Asia/Tokyo"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0 # 有効にするときは 5 に変更
     commit-message:
       prefix: "chore(ci)"
