@@ -39,7 +39,7 @@ AIに「`docs/` の〇〇を使って新しい機能の要件定義をして」�
 
 ## 技術スタック (標準構成)
 
-- Next.js 15 (App Router) + Vercel
+- Next.js 16 (App Router) + Vercel
 - Supabase PostgreSQL + Prisma
 - shadcn/ui + Tailwind CSS
 - vitest + dependency-cruiser
